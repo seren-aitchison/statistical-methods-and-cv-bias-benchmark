@@ -1,0 +1,4 @@
+method,mean_empirical_fdr,mean_power,mean_discoveries
+BH FDR (< 0.05),0.0445,0.854,107.3
+Bonferroni (< 0.05),0.0015,0.5472,65.8
+Unadjusted (p < 0.05),0.3735,0.9598,184.2
